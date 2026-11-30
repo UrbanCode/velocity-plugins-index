@@ -1,5 +1,14 @@
 [
     {
+        "semver": "1.1.12",
+        "date": "2026-11-30T17:24:37.693Z",
+        "image": "urbancode/ucv-ext-build:1.1.12",
+        "notes": [
+            "Enabled Track retries and failure reasons by default in the configuration so that when the Build integration is set up, retry details and failure reasons are automatically fetched and displayed in Loop."
+        ],
+        "supports": "5.3.1"
+    },
+    {
         "semver": "1.1.11",
         "date": "2026-11-19T05:01:31.348Z",
         "image": "urbancode/ucv-ext-build:1.1.11",
