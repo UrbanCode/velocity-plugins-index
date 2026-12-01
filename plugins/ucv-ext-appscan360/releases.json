@@ -1,5 +1,14 @@
 [
     {
+        "semver": "1.0.11",
+        "date": "2026-12-01T01:28:23.809Z",
+        "image": "urbancode/ucv-ext-appscan360:1.0.11",
+        "notes": [
+            "Made Scheduled Event the default so that once the integration is completed, data will automatically be collected in Loop without requiring any manual configuration."
+        ],
+        "supports": "5.3.1"
+    },
+    {
         "semver": "1.0.10",
         "date": "2026-11-24T07:10:39.694Z",
         "image": "urbancode/ucv-ext-appscan360:1.0.10",

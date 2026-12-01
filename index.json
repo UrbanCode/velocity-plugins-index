@@ -295,12 +295,11 @@
             "email": "urbancode-plugins@hcl.com"
         },
         "current": {
-            "semver": "1.0.10",
-            "date": "2026-11-24T07:10:39.694Z",
-            "image": "urbancode/ucv-ext-appscan360:1.0.10",
+            "semver": "1.0.11",
+            "date": "2026-12-01T01:28:23.809Z",
+            "image": "urbancode/ucv-ext-appscan360:1.0.11",
             "notes": [
-                "Added SBOM support: Integrated AppScan 360 SBOM reporting to ingest and process Software Bill of Materials data in SPDX and CycloneDX formats.",
-                " Enhanced dependency visibility: Added package, library, and license information to provide better visibility into software components and support vulnerability analysis."
+                "Made Scheduled Event the default so that once the integration is completed, data will automatically be collected in Loop without requiring any manual configuration."
             ],
             "supports": "5.3.1"
         }
@@ -396,12 +395,11 @@
             "email": "urbancode-plugins@hcl.com"
         },
         "current": {
-            "semver": "1.1.11",
-            "date": "2026-11-19T05:01:31.348Z",
-            "image": "urbancode/ucv-ext-build:1.1.11",
+            "semver": "1.1.12",
+            "date": "2026-11-30T17:24:37.693Z",
+            "image": "urbancode/ucv-ext-build:1.1.12",
             "notes": [
-                "Added requestedTime to release-events.builds to capture when a build was requested, complementing the existing build duration data.",
-                "This data enables analysis of CI queue wait time and build execution metrics."
+                "Enabled Track retries and failure reasons by default in the configuration so that when the Build integration is set up, retry details and failure reasons are automatically fetched and displayed in Loop."
             ],
             "supports": "5.3.1"
         }
