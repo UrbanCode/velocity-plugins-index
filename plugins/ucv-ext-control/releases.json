@@ -1,5 +1,14 @@
 [
     {
+        "semver": "1.1.10",
+        "date": "2026-12-03T11:49:13.856Z",
+        "image": "urbancode/ucv-ext-control:1.1.10",
+        "notes": [
+            "Enhanced pull request data with inline comments: The Control plug-in now captures and displays inline comments added to pull request reviews, which provides better visibility into review discussions."
+        ],
+        "supports": "5.3.1"
+    },
+    {
         "semver": "1.1.9",
         "date": "2026-11-16T08:47:02.342Z",
         "image": "urbancode/ucv-ext-control:1.1.9",
